@@ -13,7 +13,7 @@ from src.ui.icons import feature_icon
 if "PATH" not in os.environ:
     os.environ["PATH"] = ""
 
-version = "v1.5.13"
+version = "v1.5.14"
 # 不需要修改version, Github Action打包会自动修改
 
 key_config_option = ConfigOption(
@@ -82,6 +82,12 @@ config = {
             "name": "消耗体力培养角色",  # 可选, 默认显示仓库名称
             "file_name": "cultivation_goal",  # 可选, 对应插件清单, 用于识别本地安装
             "supported_languages": ["zh_CN"],  # 可选, 省略或留空时不限语言
+        },
+        {
+            "url": "https://github.com/Camellune/ok-nte-city-delivery",
+            "name": "运通全城",
+            "file_name": "city_delivery",
+            "supported_languages": ["zh_CN"],
         },
     ],
     "gui": {
