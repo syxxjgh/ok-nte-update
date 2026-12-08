@@ -13,7 +13,7 @@ from src.ui.icons import feature_icon
 if "PATH" not in os.environ:
     os.environ["PATH"] = ""
 
-version = "v1.5.17"
+version = "v1.5.18"
 # 不需要修改version, Github Action打包会自动修改
 
 key_config_option = ConfigOption(
@@ -165,8 +165,8 @@ config = {
     "window_size": {  # ok-script窗口大小
         "width": 1200,
         "height": 800,
-        "min_width": 600,
-        "min_height": 450,
+        "min_width": 1200,
+        "min_height": 800,
     },
     "supported_resolution": {
         "ratio": "16:9",  # 支持的游戏分辨率
