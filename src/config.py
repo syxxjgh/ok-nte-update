@@ -13,7 +13,7 @@ from src.ui.icons import feature_icon
 if "PATH" not in os.environ:
     os.environ["PATH"] = ""
 
-version = "v1.5.18"
+version = "v1.5.19"
 # 不需要修改version, Github Action打包会自动修改
 
 key_config_option = ConfigOption(
@@ -251,6 +251,7 @@ config = {
         ["src.tasks.DartTask", "DartTask"],
         ["src.tasks.AutoRewindCoinTask", "AutoRewindCoinTask"],
         ["src.tasks.AutoShopExchangeTask", "AutoShopExchangeTask"],
+        ["src.tasks.FishFrenzyTask", "FishFrenzyTask"],
         # 测试相关
         ["src.tasks.CombatDetectionTestTask", "CombatDetectionTestTask"],
         ["src.tasks.DebugCharTask", "DebugCharTask"],
